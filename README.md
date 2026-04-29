@@ -250,6 +250,3 @@ curl -X POST http://localhost:8000/review-check \
 
 **Muskan Yadav**
 BCA — Galgotias University
-
-[![GitHub](https://img.shields.io/badge/GitHub-Hardik--1226-black?style=flat-square&logo=github)](https://github.com/Hardik-1226)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-hardik--varshney-blue?style=flat-square&logo=linkedin)](https://linkedin.com/in/hardik-varshney)
